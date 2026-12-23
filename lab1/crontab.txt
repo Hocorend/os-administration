@@ -1,0 +1,1 @@
+*/5 * * * * /root/lab1/backup.sh /root/testdata >> /root/lab1/backup.log 2>&1
