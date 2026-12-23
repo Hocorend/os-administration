@@ -1,0 +1,9 @@
+node_procs_running
+node_procs_blocked
+node_processes_threads
+rate(node_schedstat_waiting_seconds_total[30s])
+rate(node_intr_total[30s])
+rate(node_network_receive_bytes_total{device="enp1s0"}[30s])
+rate(node_network_transmit_bytes_total{device="enp1s0"}[30s])
+rate(node_disk_read_bytes_total{device="vda"}[30s])
+rate(node_disk_written_bytes_total{device="vda"}[30s])
